@@ -1,4 +1,4 @@
-# carnival
+# Slack
 
 Redmineの画面を楽しく親しみやすくすることを目的として、farend basicをベースにアイコン表示の追加を中心とした変更を行いました。
 
